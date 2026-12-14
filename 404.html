@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Not Found</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html"><img src="./images/logo.svg" alt="Garden Shop logo" /></a>
+        </div>
+        <ul id="menu">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="products.html">All products</a></li>
+          <li><a href="sales.html">All sales</a></li>
+        </ul>
+        <div class="nav-right">
+          <a href="cart.html" class="cart-link">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count" class="cart-count">0</span>
+          </a>
+          <button id="burger" class="burger" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page error-page">
+        <div class="big-404">
+          <span>4</span>
+          <!-- shu yerga kaktus rasmini qo'yasan: images/cactus.png -->
+          <img src="./images/cactus.png" alt="Cactus" />
+          <span>4</span>
+        </div>
+        <h2>Page Not Found</h2>
+        <p>We're sorry, the page you requested could not be found.</p>
+        <p>Please go back to the homepage.</p>
+        <a href="index.html" class="green-btn">Go Home</a>
+      </section>
+      <section class="section-3">
+        <h1>Contact</h1>
+
+        <div class="sec-3-cards">
+          <div class="sec-3-card">
+            <p>Phone</p>
+            <h2>+7 (499) 350-66-04</h2>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Socials</p>
+            <div class="socials">
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Address</p>
+            <h2>Dubininskaya Ulitsa, 96, Moscow, Russia, 115093</h2>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Working Hours</p>
+            <h2>24 hours a day</h2>
+          </div>
+        </div>
+
+        <div class="karta">
+          <iframe
+            src="https://maps.google.com/maps?q=Dubininskaya%20Ulitsa%2096%20Moscow&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </section>
+    </main>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

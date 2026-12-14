@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Garden Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html"><img src="./images/logo.svg" alt="Garden Shop logo" /></a>
+        </div>
+        <ul id="menu">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="products.html">All products</a></li>
+          <li><a href="sales.html">All sales</a></li>
+        </ul>
+        <div class="nav-right">
+          <a href="cart.html" class="cart-link">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count" class="cart-count">0</span>
+          </a>
+          <button id="burger" class="burger" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+      <div class="base">
+        <!-- shu yerga hero rasm qo'yasan: images/hero.png (css da ulangan) -->
+        <h1>Amazing Discounts on Garden Products!</h1>
+        <button id="checkout" class="btn-1">Check out</button>
+      </div>
+    </header>
+    <main>
+      <section class="section-1" id="categories">
+        <div class="sec-2-top">
+          <h2>Categories</h2>
+          <a href="categories.html">All categories</a>
+        </div>
+        <div class="cards">
+          <a class="card-1" href="category.html?category=fertilizer">
+            <img src="./images/image-1.png" alt="Fertilizer" />
+            <p>Fertilizer</p>
+          </a>
+          <a class="card-1" href="category.html?category=protection">
+            <img src="./images/image-2.png" alt="Protective products" />
+            <p>Protective products and septic tanks</p>
+          </a>
+          <a class="card-1" href="category.html?category=planting">
+            <img src="./images/image-3.png" alt="Planting material" />
+            <p>Planting material</p>
+          </a>
+          <a class="card-1" href="category.html?category=tools">
+            <img src="./images/image-4.png" alt="Tools and equipment" />
+            <p>Tools and equipment</p>
+          </a>
+        </div>
+        <div class="sec-1-bottom">
+          <h1>5% off on the first order</h1>
+
+          <img class="plant" src="./images/hands.png" alt="Hands holding garden tools" />
+
+          <form id="form" novalidate>
+            <input id="name" type="text" placeholder="Name" />
+            <input id="phone" type="tel" placeholder="Phone number" />
+            <input id="email" type="email" placeholder="Email" />
+            <p id="message" class="message"></p>
+            <button type="submit">Get a discount</button>
+          </form>
+        </div>
+      </section>
+      <section class="section-2" id="sale">
+        <div class="sec-2-top">
+          <h2>Sale</h2>
+          <a href="sales.html">All sales</a>
+        </div>
+
+        <div class="cards">
+          <a class="card-1" href="product.html?id=9">
+            <div class="card-img">
+              <img src="./images/sale-1.png" alt="Decorative forged bridge" />
+              <span>-50%</span>
+            </div>
+            <div class="card-info">
+              <p>Decorative forged bridge</p>
+              <h2>$500 <del>$1000</del></h2>
+            </div>
+          </a>
+
+          <a class="card-1" href="product.html?id=10">
+            <div class="card-img">
+              <img src="./images/sale-2.png" alt="Flower basket" />
+              <span>-34%</span>
+            </div>
+            <div class="card-info">
+              <p>Flower basket</p>
+              <h2>$100 <del>$150</del></h2>
+            </div>
+          </a>
+
+          <a class="card-1" href="product.html?id=11">
+            <div class="card-img">
+              <img src="./images/sale-3.png" alt="Aquarium lock" />
+              <span>-25%</span>
+            </div>
+            <div class="card-info">
+              <p>Aquarium lock</p>
+              <h2>$150 <del>$200</del></h2>
+            </div>
+          </a>
+
+          <a class="card-1" href="product.html?id=1">
+            <div class="card-img">
+              <img src="./images/sale-4.png" alt="Secateurs" />
+              <span>-17%</span>
+            </div>
+            <div class="card-info">
+              <p>Secateurs</p>
+              <h2>$199 <del>$240</del></h2>
+            </div>
+          </a>
+        </div>
+      </section>
+      <section class="section-3">
+        <h1>Contact</h1>
+
+        <div class="sec-3-cards">
+          <div class="sec-3-card">
+            <p>Phone</p>
+            <h2>+7 (499) 350-66-04</h2>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Socials</p>
+            <div class="socials">
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Address</p>
+            <h2>Dubininskaya Ulitsa, 96, Moscow, Russia, 115093</h2>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Working Hours</p>
+            <h2>24 hours a day</h2>
+          </div>
+        </div>
+
+        <div class="karta">
+          <iframe
+            src="https://maps.google.com/maps?q=Dubininskaya%20Ulitsa%2096%20Moscow&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </section>
+    </main>
+    <script src="./js/main.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>

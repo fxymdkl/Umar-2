@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html"><img src="./images/logo.svg" alt="Garden Shop logo" /></a>
+        </div>
+        <ul id="menu">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="products.html">All products</a></li>
+          <li><a href="sales.html">All sales</a></li>
+        </ul>
+        <div class="nav-right">
+          <a href="cart.html" class="cart-link">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count" class="cart-count">0</span>
+          </a>
+          <button id="burger" class="burger" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page">
+        <div class="product">
+          <div class="product-img">
+            <img id="product-img" alt="" />
+          </div>
+          <div class="product-info">
+            <h1 id="product-name"></h1>
+            <div class="product-price">
+              <h2 id="product-price"></h2>
+              <del id="product-old"></del>
+              <span id="product-badge"></span>
+            </div>
+            <div class="buy-row">
+              <div class="counter">
+                <button id="minus">-</button>
+                <input id="count" value="1" readonly />
+                <button id="plus">+</button>
+              </div>
+              <button class="green-btn" id="add-btn">Add to cart</button>
+            </div>
+            <h3 class="description-title">Description</h3>
+            <p class="description short" id="description"></p>
+            <button class="read-more" id="read-more">Read more</button>
+          </div>
+        </div>
+      </section>
+      <section class="section-3">
+        <h1>Contact</h1>
+
+        <div class="sec-3-cards">
+          <div class="sec-3-card">
+            <p>Phone</p>
+            <h2>+7 (499) 350-66-04</h2>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Socials</p>
+            <div class="socials">
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Address</p>
+            <h2>Dubininskaya Ulitsa, 96, Moscow, Russia, 115093</h2>
+          </div>
+
+          <div class="sec-3-card">
+            <p>Working Hours</p>
+            <h2>24 hours a day</h2>
+          </div>
+        </div>
+
+        <div class="karta">
+          <iframe
+            src="https://maps.google.com/maps?q=Dubininskaya%20Ulitsa%2096%20Moscow&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </section>
+    </main>
+    <script src="./js/products.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/product.js"></script>
+  </body>
+</html>
